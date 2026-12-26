@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website CĐ09 tìm hiểu nông nghiệp và nông sản đặc trưng tại Vĩnh Long, Bến Tre và Trà Vinh trước đây.">
+  <title>Nông Sản Vĩnh Long | CĐ09</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+  <!-- Dữ liệu JSON được nạp bằng fetch() trong app.js, không nhúng JSON như một script. -->
+</head>
+<body>
+  <div class="topline"><div class="container topline-inner"><span>🌱 DỰ ÁN TIN HỌC 12 · VĨNH LONG SỐ 2026–2027</span><span>CĐ09 · NÔNG NGHIỆP & NÔNG SẢN ĐẶC TRƯNG</span></div></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Nông Sản Vĩnh Long - Trang chủ"><span class="brand-mark">🌾</span><span><strong>NÔNG SẢN</strong><small>VĨNH LONG</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#home">Trang chủ</a><a href="#about">Giới thiệu</a><a href="#catalog">Danh mục</a><a href="#map">Bản đồ</a><a href="#utilities">Tiện ích</a><a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> KHÁM PHÁ NÔNG SẢN ĐỊA PHƯƠNG</div>
+          <h1>Từ vườn cây<br><em>đến mùa vàng.</em></h1>
+          <p class="hero-lead">Một góc nhìn số về nông nghiệp miền Tây: tìm hiểu nông sản, vùng sản xuất, mùa vụ và thử tính toán kế hoạch thu hoạch.</p>
+          <div class="hero-actions"><a class="btn btn-light" href="#catalog">Khám phá nông sản <span>↗</span></a><a class="text-link" href="#utilities">Dùng tiện ích <span>→</span></a></div>
+          <div class="hero-meta"><span>15 bản ghi dữ liệu</span><span>·</span><span>3 khu vực</span><span>·</span><span>7 điểm bản đồ</span></div>
+        </div>
+        <div class="hero-art" aria-label="Minh họa cánh đồng, cây dừa và nông sản miền Tây" role="img">
+          <div class="sun"></div><div class="field field-back"></div><div class="field field-front"></div>
+          <div class="art-sticker sticker-one">🥥</div><div class="art-sticker sticker-two">🍊</div><div class="art-sticker sticker-three">🌾</div>
+          <div class="art-label"><small>VÙNG ĐẤT TRÙ PHÚ</small><strong>MEKONG<br>DELTA</strong></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 / 06</span><span class="hero-line"></span><span>TRA CỨU · THỐNG KÊ · TÍNH TOÁN</span></div>
+    </section>
+
+    <section class="quick-facts container" aria-label="Tổng quan website">
+      <div><strong id="totalProducts">15</strong><span>BẢN GHI NÔNG SẢN</span></div>
+      <div><strong>03</strong><span>KHU VỰC PHÂN VÙNG</span></div>
+      <div><strong>07</strong><span>ĐIỂM KHÁM PHÁ BẢN ĐỒ</span></div>
+      <div><strong>03</strong><span>TIỆN ÍCH CHUYÊN ĐỀ</span></div>
+    </section>
+
+    <section class="section intro-section" id="about">
+      <div class="container two-col">
+        <div><div class="section-kicker">01 — GIỚI THIỆU</div><h2>Nông nghiệp là câu chuyện<br><em>của vùng đất.</em></h2></div>
+        <div class="intro-text"><p>Website được xây dựng cho chủ đề <strong>CĐ09 – Nông nghiệp và nông sản đặc trưng</strong>, hướng đến người học và người dân muốn tra cứu sản phẩm, mùa vụ và vùng sản xuất ở địa phương.</p><p>Dữ liệu phân vùng theo ba khu vực lịch sử: Vĩnh Long cũ, Bến Tre cũ và Trà Vinh cũ. Mỗi bản ghi có mã, mô tả, nguồn tham khảo và ngày đối chiếu. Những dữ liệu chưa có căn cứ được ghi rõ, không tự tạo số liệu.</p><div class="note-inline">Dữ liệu tham khảo không thay thế khuyến cáo kỹ thuật hoặc thông tin thị trường mới nhất.</div></div>
+      </div>
+      <div class="container region-strip"><div><span>01</span><strong>Vĩnh Long cũ</strong><small>Vườn cây · cây có múi · khoai lang</small></div><div><span>02</span><strong>Bến Tre cũ</strong><small>Dừa · cây ăn trái · lúa</small></div><div><span>03</span><strong>Trà Vinh cũ</strong><small>Dừa sáp · lúa · thủy sản</small></div></div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-kicker">02 — THƯ VIỆN DỮ LIỆU</div><h2>Khám phá <em>nông sản.</em></h2></div><p>Tìm theo tên hoặc từ khóa, kết hợp bộ lọc để tìm đúng sản phẩm bạn đang quan tâm.</p></div>
+        <div class="catalog-toolbar">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm tên nông sản, giống, khu vực..." aria-label="Tìm nông sản"></label>
+          <label class="filter-field"><span>Khu vực</span><select id="regionFilter"><option value="">Tất cả khu vực</option><option>Vĩnh Long cũ</option><option>Bến Tre cũ</option><option>Trà Vinh cũ</option></select></label>
+          <label class="filter-field"><span>Loại sản phẩm</span><select id="typeFilter"><option value="">Tất cả loại</option></select></label>
+          <label class="filter-field"><span>Sắp xếp</span><select id="sortSelect"><option value="name-asc">Tên A → Z</option><option value="name-desc">Tên Z → A</option><option value="region">Theo khu vực</option><option value="type">Theo loại sản phẩm</option></select></label>
+          <button class="btn btn-outline reset-btn" id="resetFilters">Đặt lại</button>
+        </div>
+        <div class="catalog-status"><span id="resultCount">Đang tải dữ liệu...</span><button class="favorites-toggle" id="favoritesToggle" aria-pressed="false">☆ Chỉ xem đã lưu <span id="favoriteCount">0</span></button></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"><div class="loading-state">Đang tải danh mục nông sản…</div></div>
+        <div class="empty-state hidden" id="emptyState"><span>⌕</span><strong>Chưa tìm thấy nông sản phù hợp</strong><p>Hãy thử từ khóa khác hoặc đặt lại bộ lọc.</p><button class="btn btn-outline" id="emptyReset">Xóa bộ lọc</button></div>
+      </div>
+    </section>
+
+    <section class="section map-section" id="map">
+      <div class="container">
+        <div class="section-heading light-heading"><div><div class="section-kicker">03 — VÙNG SẢN XUẤT</div><h2>Khám phá trên <em>bản đồ.</em></h2></div><p>Chọn một địa danh để xem khu vực, thông tin liên quan và mở bản đồ chỉ đường.</p></div>
+        <div class="map-layout">
+          <div class="map-list" id="mapList" aria-label="Danh sách địa điểm"></div>
+          <div class="map-view"><div class="map-caption"><span class="map-pin">⌖</span><div><small>ĐỊA ĐIỂM ĐANG CHỌN</small><strong id="mapPointName">Chọn một địa điểm</strong></div></div><div class="map-frame-wrap"><iframe id="mapFrame" title="Bản đồ khu vực sản xuất" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Vinh+Long+Vietnam&output=embed"></iframe></div><div class="map-detail"><p id="mapPointDescription">Bản đồ sẽ hiển thị khu vực bạn chọn.</p><div class="map-links"><a id="mapDirections" href="https://www.google.com/maps/search/?api=1&query=Vinh+Long+Vietnam" target="_blank" rel="noopener">Mở chỉ đường ↗</a><a id="mapSource" href="#" target="_blank" rel="noopener">Nguồn địa điểm ↗</a></div></div></div>
+        </div>
+        <p class="map-disclaimer">Lưu ý: Các điểm thể hiện địa danh/vùng sản xuất được nguồn tham khảo nhắc đến, không phải tọa độ của một vườn hoặc ao nuôi riêng lẻ. Bản đồ nền do Google Maps cung cấp.</p>
+      </div>
+    </section>
+
+    <section class="section utilities-section" id="utilities">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-kicker">04 — TIỆN ÍCH CHUYÊN ĐỀ CĐ09</div><h2>Biến dữ liệu thành <em>hành động.</em></h2></div><p>Ba công cụ theo yêu cầu CĐ09: lịch mùa vụ, biểu đồ số liệu và dự toán thu hoạch.</p></div>
+        <div class="utility-tabs" role="tablist" aria-label="Chọn tiện ích"><button class="utility-tab active" data-tab="seasonPanel" role="tab" aria-selected="true">01 · Lịch mùa vụ</button><button class="utility-tab" data-tab="chartPanel" role="tab" aria-selected="false">02 · Biểu đồ dữ liệu</button><button class="utility-tab" data-tab="calculatorPanel" role="tab" aria-selected="false">03 · Tính thu hoạch</button></div>
+
+        <div class="utility-panel active" id="seasonPanel" role="tabpanel">
+          <div class="utility-intro"><div><span class="utility-number">01</span><h3>Lịch mùa vụ tham khảo</h3><p>Chỉ hiển thị thông tin mùa vụ đã được nguồn dẫn hỗ trợ; nội dung thiếu căn cứ sẽ được đánh dấu để nhóm tiếp tục khảo sát.</p></div><label class="filter-field month-filter"><span>Lọc theo tháng dương lịch</span><select id="monthFilter"><option value="">Tất cả tháng</option></select></label></div>
+          <div class="season-summary" id="seasonSummary"></div><div class="season-grid" id="seasonGrid"></div>
+          <p class="small-note">Mốc mùa vụ trong nguồn cũ có thể thay đổi theo thời tiết, giống và kỹ thuật canh tác. Cần cập nhật từ cơ quan chuyên môn hoặc nhà vườn trước khi áp dụng.</p>
+        </div>
+
+        <div class="utility-panel" id="chartPanel" role="tabpanel" hidden>
+          <div class="utility-intro"><div><span class="utility-number">02</span><h3>Biểu đồ sản lượng có nguồn</h3><p>Biểu đồ chỉ hiển thị số liệu có nguồn trực tiếp, cùng đơn vị và cùng kỳ báo cáo. Khi chưa có số liệu đã kiểm chứng, bạn có thể bổ sung tại biểu mẫu bên dưới.</p></div><div class="chart-selectors"><label class="filter-field"><span>Kỳ thống kê</span><select id="chartPeriod"></select></label><label class="filter-field"><span>Đơn vị</span><select id="chartUnit"></select></label></div></div>
+          <div class="chart-card"><div class="chart-topline"><div><small>THỐNG KÊ SẢN LƯỢNG ĐÃ KIỂM CHỨNG</small><strong id="chartTitle">Lúa Trà Vinh</strong></div><span class="data-source-tag">DỮ LIỆU CÓ NGUỒN</span></div><div class="chart-area" id="chartArea" aria-live="polite"></div><div class="chart-legend"><span class="legend-dot"></span><span id="chartMeta">Cùng đơn vị · cùng kỳ thống kê</span></div></div>
+          <div class="data-entry-card"><div><h4>Thêm số liệu đã kiểm chứng</h4><p>Nhập số liệu nhóm tự tìm được, kèm nguồn trực tiếp. Dữ liệu lưu trên trình duyệt này.</p></div><form id="statForm" class="stat-form"><label>Tên số liệu<input id="statLabel" type="text" maxlength="80" placeholder="Ví dụ: Sản lượng vụ Hè Thu" required></label><label>Sản lượng<input id="statValue" type="number" min="0" step="any" placeholder="Nhập số liệu" required></label><label>Đơn vị<select id="statUnit"><option>tấn</option><option>kg</option><option>ha</option><option>trái</option></select></label><label>Kỳ thống kê<input id="statPeriod" type="text" maxlength="60" placeholder="Ví dụ: Năm 2025" required></label><label class="source-input">URL nguồn<input id="statSource" type="url" placeholder="https://..." required></label><button class="btn btn-primary" type="submit">Lưu số liệu</button></form><div class="form-feedback" id="statFeedback" role="status"></div><div class="saved-stats" id="savedStats"></div></div>
+        </div>
+
+        <div class="utility-panel" id="calculatorPanel" role="tabpanel" hidden>
+          <div class="calculator-layout"><div class="calculator-copy"><span class="utility-number">03</span><h3>Dự toán sản lượng<br><em>và doanh thu.</em></h3><p>Nhập diện tích, năng suất và giá bán để tạo một kịch bản tính toán. Kết quả chỉ là giả định, không phải dự báo hoặc tư vấn sản xuất.</p><div class="calc-equation">Sản lượng = Diện tích × Năng suất<br>Doanh thu = Sản lượng × Giá bán</div></div><form class="calculator-form" id="calculatorForm"><div class="calc-form-title"><strong>CÔNG CỤ TÍNH THỬ</strong><span>MÔ PHỎNG</span></div><label>Diện tích canh tác <div class="input-with-unit"><input id="areaInput" type="number" min="0.0001" step="any" value="2" required><span>ha</span></div></label><label>Năng suất dự kiến <div class="input-with-unit"><input id="yieldInput" type="number" min="0.0001" step="any" value="5" required><span>tấn/ha</span></div></label><label>Giá bán giả định <div class="input-with-unit"><input id="priceInput" type="number" min="0" step="any" placeholder="Nhập giá bán"><select id="priceUnit" aria-label="Đơn vị giá"><option value="kg">đồng/kg</option><option value="ton">đồng/tấn</option></select></div></label><div class="calc-results"><div><small>SẢN LƯỢNG DỰ KIẾN</small><strong id="yieldResult">10 tấn</strong></div><div><small>DOANH THU GIẢ ĐỊNH</small><strong id="revenueResult">—</strong></div></div><p class="calc-warning" id="calcWarning">Kết quả tính toán thay đổi tự động khi bạn nhập dữ liệu.</p><button class="btn btn-outline" id="clearCalculator" type="button">Xóa số liệu</button></form></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section saved-section">
+      <div class="container saved-layout"><div><div class="section-kicker">05 — DANH SÁCH CỦA BẠN</div><h2>Lưu lại điều<br><em>muốn tìm hiểu.</em></h2><p>Danh sách yêu thích được lưu trên trình duyệt bằng localStorage và vẫn còn sau khi tải lại trang.</p></div><div class="saved-card"><div class="saved-card-head"><strong>☆ Nông sản đã lưu</strong><span id="savedTotal">0 mục</span></div><div id="savedProducts" class="saved-products"><p class="muted">Bạn chưa lưu nông sản nào.</p></div></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout"><div><div class="section-kicker">06 — LIÊN HỆ / GÓP Ý</div><h2>Cùng hoàn thiện<br><em>kho dữ liệu.</em></h2><p>Gửi góp ý về nội dung hoặc nguồn tham khảo. Biểu mẫu chỉ mô phỏng và lưu cục bộ trên trình duyệt, không gửi đến máy chủ.</p><div class="contact-sign">NÔNG SẢN VĨNH LONG <span>·</span> DỰ ÁN CĐ09</div></div><form class="feedback-form" id="feedbackForm"><label>Chủ đề góp ý<select id="feedbackTopic"><option value="Thông tin nông sản">Thông tin nông sản</option><option value="Mùa vụ">Mùa vụ</option><option value="Nguồn tham khảo">Nguồn tham khảo</option><option value="Giao diện website">Giao diện website</option></select></label><label>Nội dung góp ý<textarea id="feedbackMessage" rows="4" maxlength="500" placeholder="Nhập nội dung góp ý (không ghi thông tin cá nhân)..." required></textarea></label><button class="btn btn-light" type="submit">Lưu góp ý trên thiết bị ↗</button><div class="form-feedback" id="feedbackStatus" role="status"></div></form></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">🌾</span><span><strong>NÔNG SẢN</strong><small>VĨNH LONG</small></span></a><p>Tra cứu có nguồn · Tôn trọng dữ liệu · Phát triển bền vững</p><a href="#home" class="back-top">Lên đầu trang ↑</a></div><div class="container footer-bottom"><span>© 2026–2027 · Dự án Tin học 12 · CĐ09</span><span>Dữ liệu được đối chiếu ngày 16/12/2026. Vui lòng kiểm tra nguồn gốc trước khi sử dụng.</span></div></footer>
+
+  <dialog class="detail-dialog" id="detailDialog" aria-labelledby="detailTitle"><button class="dialog-close" id="closeDialog" aria-label="Đóng">×</button><div id="detailContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
